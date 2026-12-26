@@ -721,8 +721,6 @@ class App(tk.Tk):
         self.title(f"BookTek {__version__}")
         self.geometry("1100x700")
         self.minsize(820, 520)
-        if self.winfo_screenwidth() < 1600:  # petit écran (ex. 1280×1024) : plein écran ; sinon 1100×700 (ex. 1920×1080)
-            self.state("zoomed")
         try:  # icône de toutes les fenêtres ; embarquée dans l'exe par tools/release.py (--add-data)
             self.iconbitmap(default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "icon.ico"))
         except tk.TclError:
