@@ -2,6 +2,11 @@
 
 Les sections de ce fichier servent de notes de version : `tools/release.py` publie la section correspondant à la version en cours comme description de la release GitHub, affichée aussi dans l'application au moment d'installer une mise à jour.
 
+## [1.18.1] - 2026-12-26
+
+### Corrections
+- Sur un écran de petite taille (par exemple 1280×1024), la fiche du livre n'est plus coupée à droite : la jaquette s'affiche au-dessus du texte. L'affichage en 1920×1080 ne change pas.
+
 ## [1.18.0] - 2026-11-22
 
 ### Ajouts
